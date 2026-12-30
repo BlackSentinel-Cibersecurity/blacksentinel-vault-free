@@ -350,7 +350,7 @@ npm run typecheck        # Verificar tipos
 
 - Errores y preguntas: [abre un issue](https://github.com/BlackSentinel-Cibersecurity/blacksentinel-vault-free/issues) en este repositorio.
 - Reportes de seguridad: sigue [security.txt](https://blacksentinel.tech/.well-known/security.txt). No abras un issue público para una vulnerabilidad.
-- Todo lo demás: BlackSentinel-tech@protonmail.com
+- Todo lo demás: founders@blacksentinel.tech
 
 ## Licencia
 
